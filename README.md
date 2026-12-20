@@ -23,7 +23,6 @@ I'm a physics-trained quantitative researcher (M.Sc. Physics, UTRGV and Universi
 | | |
 |---|---|
 | **2022 – present** | Independent Quantitative Researcher & Algorithmic Trading Developer |
-| **2024 – present** | Accountant, Financial Operations & Budget Forecasting, Lifespire Inc. |
 | **2020 – 2021** | Machine Learning Engineer, S9 Technology |
 | **2017 – 2019** | Graduate Research & Teaching Assistant, Computational Physics, UTRGV |
 | **2016 – 2017** | Research Fellow, Bangladesh Atomic Energy Commission |
